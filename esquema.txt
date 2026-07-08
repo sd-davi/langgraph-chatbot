@@ -1,0 +1,41 @@
+chatbot_estudante/
+│
+├── main.py                    →  entrada do programa
+│
+├── graph/
+│   ├── __init__.py
+│   ├── builder.py             →  monta e compila o grafo
+│   └── nodes.py               →  todos os nodes
+│
+├── agents/
+│   ├── __init__.py
+│   ├── assistente.py          →  llm com RAG
+│   ├── planejador.py          →  llm que gera plano de estudos
+│   └── recomendador.py        →  llm que recomenda conteúdo
+│
+├── tools/
+│   ├── __init__.py
+│   ├── rag_tool.py            →  busca no banco vetorial
+│   ├── plano_tool.py          →  lê XLSX e gera plano
+│   └── recomenda_tool.py      →  recomenda conteúdo
+│
+├── rag/
+│   ├── __init__.py
+│   ├── loader.py              →  lê e divide PDFs em chunks
+│   ├── indexer.py             →  indexa no ChromaDB
+│   └── retriever.py           →  busca no banco vetorial
+│
+├── state/
+│   ├── __init__.py
+│   └── state.py               →  State do grafo
+│
+├── prompts/
+│   ├── __init__.py
+│   └── prompts.py             →  todos os system prompts
+│
+├── banco_vetorial/            →  gerado automaticamente pelo ChromaDB
+│
+├── docs/                      →  PDFs do curso
+│
+├── config.json                →  metadados do curso
+└── .env                       →  chaves de API
